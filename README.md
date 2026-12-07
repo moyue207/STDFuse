@@ -4,7 +4,7 @@
 
 Meiling Li, Chunyang Cheng, Yanglin Deng, Tianyang Xu
 
-*AAAI 2027*
+*Accepted to AAAI 2027*
 
 ---
 
